@@ -1,3 +1,4 @@
 this is my community pro initial setup
 this is about local events and festivals
-adding new feature
+adding new feature 
+adding registration module
